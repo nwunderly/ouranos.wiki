@@ -1,13 +1,10 @@
-### Configuration
-
-
-#### Setup
+### Setup
 
 To initialize the server's config, use the `?init` command. The server's configuration should now be accessible through the `?config` command.
 `?help config` gives a breakdown of the subcommands used to edit the server's configuration.
 
 
-#### Config options
+### Config options
 
 `?config`\
 View the server's configuration.
